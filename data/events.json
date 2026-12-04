@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-03T18:50:32.092910+00:00",
+  "updated": "2026-12-04T09:56:19.955669+00:00",
   "events": [
-    {
-      "title": "Thanksgiving Community Dinner",
-      "start": "2026-11-26T17:00:00Z",
-      "end": "2026-11-26T19:00:00Z",
-      "allDay": false,
-      "description": "(Bill Munson added)"
-    },
-    {
-      "title": "Members Bar Bingo",
-      "start": "2026-11-26T23:00:00Z",
-      "end": "2026-11-27T01:00:00Z",
-      "allDay": false,
-      "description": "(Bill Munson added)"
-    },
     {
       "title": "Weekly Drawing",
       "start": "2026-12-01T00:00:00Z",
