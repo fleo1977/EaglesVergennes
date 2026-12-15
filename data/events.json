@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-14T15:43:34.988174+00:00",
+  "updated": "2026-12-15T12:43:07.558941+00:00",
   "events": [
-    {
-      "title": "Weekly Drawing",
-      "start": "2026-12-08T00:00:00Z",
-      "end": "2026-12-08T00:00:00Z",
-      "allDay": false,
-      "description": "If you signed the books during the week and are present during drawing, you will get 100% of proceeds, if you signed the weekly and are not present during drawing, you will get 50% of proceeds.\n\n(Bill Munson added)"
-    },
     {
       "title": "Aux Meeting",
       "start": "2026-12-09T00:00:00Z",
