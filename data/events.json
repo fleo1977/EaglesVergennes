@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-15T12:43:07.558941+00:00",
+  "updated": "2026-12-16T06:35:58.301328+00:00",
   "events": [
-    {
-      "title": "Aux Meeting",
-      "start": "2026-12-09T00:00:00Z",
-      "end": "2026-12-09T01:00:00Z",
-      "allDay": false,
-      "description": "(Bill Munson added)"
-    },
-    {
-      "title": "Aerie Meeting",
-      "start": "2026-12-09T00:00:00Z",
-      "end": "2026-12-09T01:00:00Z",
-      "allDay": false,
-      "description": "(Bill Munson added)"
-    },
     {
       "title": "Queen of Hearts Drawing",
       "start": "2026-12-10T00:00:00Z",
